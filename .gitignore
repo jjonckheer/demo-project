@@ -1,0 +1,11 @@
+node_modules/
+dist/
+*.log
+.DS_Store
+.env
+.vscode/
+*.swp
+*.swo
+*~
+package-lock.json
+yarn.lock
