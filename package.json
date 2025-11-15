@@ -1,0 +1,34 @@
+{
+  "name": "pdf-to-excel-addin",
+  "version": "1.0.0",
+  "description": "Excel add-in that converts PDF files to Excel spreadsheets",
+  "main": "src/taskpane/taskpane.js",
+  "scripts": {
+    "start": "office-addin-debugging start manifest.xml",
+    "stop": "office-addin-debugging stop manifest.xml",
+    "build": "webpack --mode production",
+    "dev": "webpack --mode development --watch"
+  },
+  "keywords": [
+    "Excel",
+    "Office Add-in",
+    "PDF",
+    "Converter"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "core-js": "^3.32.0",
+    "pdfjs-dist": "^3.11.174",
+    "regenerator-runtime": "^0.14.0"
+  },
+  "devDependencies": {
+    "@types/office-js": "^1.0.320",
+    "copy-webpack-plugin": "^11.0.0",
+    "html-webpack-plugin": "^5.5.3",
+    "office-addin-debugging": "^5.0.8",
+    "webpack": "^5.88.2",
+    "webpack-cli": "^5.1.4",
+    "webpack-dev-server": "^4.15.1"
+  }
+}
